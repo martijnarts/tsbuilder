@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc && vite build",
     "test": "vitest",
-    "typetest": "vitest typecheck"
+    "typetest": "vitest --typecheck.only"
   },
   "main": "./dist/tsbuilder.umd.cjs",
   "module": "./dist/tsbuilder.js",
@@ -31,19 +31,12 @@
     "url": "https://github.com/martijnarts/tsbuilder/issues"
   },
   "devDependencies": {
-    "@types/node": "^20.8.3",
-    "@typescript-eslint/eslint-plugin": "^6.7.4",
-    "@typescript-eslint/parser": "^6.0.0",
-    "eslint": "^8.0.1",
-    "eslint-config-airbnb-typescript": "^17.1.0",
-    "eslint-config-standard-with-typescript": "^39.1.1",
-    "eslint-plugin-import": "^2.25.2",
-    "eslint-plugin-n": "^15.0.0 || ^16.0.0 ",
-    "eslint-plugin-promise": "^6.0.0",
-    "typescript": "^5.2.2",
-    "vite": "^4.4.11",
-    "vite-plugin-doctest": "^0.1.1",
-    "vite-plugin-dts": "^3.6.0",
-    "vitest": "^0.34.6"
-  }
+    "@microsoft/api-extractor": "^7.61.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vite-plugin-doctest": "^3.0.0",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.31.0"
 }
