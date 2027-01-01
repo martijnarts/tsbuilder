@@ -27,9 +27,7 @@ $ yarn add @totempaaltj/tsbuilder
 
 Basic usage:
 
-<!-- @import.meta.vitest -->
-
-```typescript
+```typescript @import.meta.vitest
 const { TSBuilder, Build } = await import("./src/index");
 
 const builder = new TSBuilder<{
@@ -55,9 +53,7 @@ expect(result2).toEqual({
 
 You can also use the builder to build a class:
 
-<!-- @import.meta.vitest -->
-
-```typescript
+```typescript @import.meta.vitest
 const { TSBuilder, Build } = await import("./src/index");
 
 class Foo {
